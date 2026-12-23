@@ -14,27 +14,24 @@ export function About() {
         />
         <div className={styles.bio}>
           <p>
-            After spending over three years building and maintaining 20+
-            production sites in an agency setting, I wanted to push beyond the
-            frontend and own the whole stack. I’m currently immersed in a
-            full-stack development program in Sweden, combining that past
-            production experience with modern application architecture as I
-            prepare for my April–July 2027 internship.
+            After three years of building and looking after 20+ sites at an
+            agency, I wanted to move beyond the frontend and own the whole
+            stack. These days I’m studying full-stack development in Sweden,
+            building on that hands-on experience ahead of my internship in
+            April–July 2027.
           </p>
           <p>
-            Whether I’m structuring a React app or configuring a Linux VPS, my
-            rule is the same: keep it simple. I’m unapologetically loyal to
-            feature-based folder structures, lean dependencies, and vanilla CSS.
-            That mindset is what shaped Count Your Bites, a lightweight calorie
-            tracker I built to solve a daily annoyance for my wife and me—now
-            quietly used by a couple of friends and next on my list for an
-            architectural rewrite.
+            Whether I’m organizing a React app or setting up a Linux VPS, I
+            stick to the same rule: keep it simple. I like feature-based
+            folders, few dependencies, and vanilla CSS. That mindset shaped
+            Count Your Bites, a lightweight calorie tracker I built to solve a
+            daily annoyance for my wife and me. A couple of friends use it too,
+            and it’s next on my list for a cleaner rewrite.
           </p>
           <p>
-            When I step away from the keyboard, you’ll usually find me hanging
-            out with my family, out for a run, at the outdoor gym, or baking
-            something from scratch (cooking, on the other hand, I’ll happily
-            skip).
+            Away from the screen, I’m usually spending time with my family, out
+            for a run, or at the outdoor gym. I also love baking. Regular
+            cooking, on the other hand, I’ll happily skip.
           </p>
         </div>
       </div>
