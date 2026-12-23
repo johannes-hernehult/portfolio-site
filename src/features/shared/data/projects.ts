@@ -7,7 +7,7 @@ export const PROJECTS: Project[] = [
     slug: "count-your-bites",
     title: "Count Your Bites",
     description:
-      "Self-hosted calorie and macro tracker with custom nutrition targets, analytics, and session auth.",
+      "A self-hosted calorie and macro tracker I built for everyday use—with custom targets, weekly trends, and proper auth.",
     tags: [
       "Svelte 5",
       "SvelteKit",
@@ -20,8 +20,8 @@ export const PROJECTS: Project[] = [
     url: "/images/projects/cyb-cover.webp",
     altText: "Screenshot of the Count Your Bites web application",
     overview: [
-      "Count Your Bites is a self-hosted fullstack calorie and macro-tracking web application built with Svelte 5 and SvelteKit. Users can configure custom nutrition targets and monitor daily intake.",
-      "The backend pairs SQLite and Drizzle ORM with schema migrations, SvelteKit form actions, and server-side validation for type-safe persistence. Authentication is handled via Better Auth with session management, email verification, password reset flows, and API rate limiting.",
+      "I built Count Your Bites because my wife and I wanted a simpler, self-hosted way to track daily calories and macros without dealing with bloated apps. It lets you set custom nutrition targets, log meals quickly, and keep an eye on weekly averages.",
+      "Under the hood, I paired SQLite and Drizzle ORM for straightforward, zero-config storage with schema migrations and server-side validation. Better Auth handles sessions, email verification, password resets, and rate limiting so the app stays dependable for the friends who use it too.",
     ],
     images: [
       {
@@ -63,13 +63,13 @@ export const PROJECTS: Project[] = [
     slug: "portfolio-website",
     title: "Portfolio Website",
     description:
-      "Responsive developer portfolio built with React, TypeScript, CSS Modules, and fluid grid layouts.",
+      "My own corner of the web—built with React, TypeScript, and CSS Modules without reaching for a UI framework.",
     tags: ["React", "TypeScript", "CSS Modules", "Responsive Design"],
     url: "/images/projects/portfolio-hero.webp",
     altText: "Cover image of Portfolio Website",
     overview: [
-      "A personal portfolio built with React, TypeScript, and CSS Modules on top of a custom design-token stylesheet—no third-party UI or CSS frameworks. A fixed sidebar on desktop collapses into a sticky top navigation bar on smaller screens, paired with a dense 12-column project grid and scroll-spy section tracking.",
-      "The codebase follows a feature-based structure with route-level code splitting and hover/focus prefetching for project pages. Custom hooks handle session-backed scroll restoration, native <dialog> lightbox navigation with keyboard and reduced-motion support, and async form submissions through EmailJS.",
+      "I built this site with React, TypeScript, and CSS Modules on top of a custom design-token stylesheet—skipping third-party UI and CSS frameworks to keep things lean. On desktop it uses a fixed sidebar and a 12-column project grid, then collapses into a sticky top bar on smaller screens.",
+      "I organized the code by feature with route-level code splitting and prefetching on hover or focus so project pages feel instant. Small custom hooks handle scroll restoration, active-section tracking, and a native <dialog> lightbox with keyboard navigation, while global CSS handles reduced-motion preferences and EmailJS powers the contact form.",
     ],
     images: [
       {
@@ -131,7 +131,7 @@ export const PROJECTS: Project[] = [
     slug: "cv-website",
     title: "CV Website",
     description:
-      "Zero-dependency static CV with print-ready A4 styling, client-side sorting, and Docker/Kamal deployment.",
+      "A no-build, zero-dependency static CV that doubles as a clean printable A4 resume, deployed with Docker and Kamal.",
     tags: [
       "HTML",
       "CSS",
@@ -144,8 +144,8 @@ export const PROJECTS: Project[] = [
     url: "/images/projects/cv-profile-skills.webp",
     altText: "Cover image of CV website",
     overview: [
-      "Built as a zero-dependency static site using semantic HTML, a single token-driven vanilla stylesheet, and progressive-enhancement JavaScript—no build step required. Dedicated @page and @media print rules pair with a one-click download button to format the page cleanly as a printable A4 resume.",
-      "Lightweight scripts add experience sorting (by newest, oldest, or type) and client-side contact obfuscation with graceful <noscript> fallbacks. The site runs in an unprivileged Alpine Nginx container with asset caching, a /up healthcheck endpoint, and automated SSL deployment via Kamal.",
+      "I wanted a CV that works just as well on paper as it does in a browser, so I built it with plain semantic HTML, one token-driven stylesheet, and a touch of JavaScript—no build step needed. Custom @page and @media print rules let a single click turn the page into a tidy A4 PDF.",
+      "A bit of lightweight JS adds sorting (newest, oldest, or by type) and contact obfuscation with <noscript> fallbacks. In production, it runs in an unprivileged Alpine Nginx container with asset caching, a /up healthcheck, and automated SSL deploys via Kamal.",
     ],
     images: [
       {
@@ -182,7 +182,7 @@ export const PROJECTS: Project[] = [
     slug: "too-doo",
     title: "TooDoo",
     description:
-      "C#/.NET 10 terminal task manager with color-coded due dates, sorting, and crash-safe JSON storage.",
+      "A C# and .NET 10 terminal task manager with color-coded due dates, sorting, and crash-safe JSON storage.",
     tags: [
       "C#",
       ".NET 10",
@@ -194,8 +194,8 @@ export const PROJECTS: Project[] = [
     url: "/images/projects/toodoo.png",
     altText: "Terminal window running the TooDoo C# console task manager",
     overview: [
-      "TooDoo is a terminal task manager built with C# and .NET 10 for tracking tasks by title, due date, and project. It features separate to-do and completed lists, sorting by due date or project, short ambiguity-free 4-character task IDs, and an ANSI color-coded table renderer.",
-      "Originally built as a single tangled script, the codebase was refactored into a unidirectional architecture separating ConsoleUI, Views, TaskService, and TaskRepository. Atomic temp-file swaps protect saves against mid-write crashes, while corrupt JSON files are automatically backed up on startup rather than overwritten.",
+      "TooDoo is a terminal task manager I wrote in C# and .NET 10 for tracking tasks by title, due date, and project. It splits to-do and completed lists, sorts by due date or project, uses short 4-character task IDs to avoid typos, and prints everything in an ANSI color-coded table.",
+      "It started life as a single tangled script, so I refactored it into a clean one-way flow separating ConsoleUI, Views, TaskService, and TaskRepository. Saves swap in an atomic temp file to guard against mid-write crashes, and if the JSON ever gets corrupted, it’s backed up on startup instead of wiped.",
     ],
     images: [
       {
