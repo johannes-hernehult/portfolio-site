@@ -10,10 +10,10 @@ export const EXPERIENCES: Experience[] = [
     from: 2026,
     to: 2027,
     highlights: [
-      "Building fullstack apps with C#, ASP.NET Core (Web API, MVC, Identity), Entity Framework, and React",
-      "Shipping weekly solo and team sprints focused on REST APIs, relational data modeling, and clean architecture",
-      "Deploying to Azure (AZ-900) and wiring up applied AI features in Python",
-      "Wrapping up with a 14-week industry internship (Apr – Jul 2027)",
+      "Spending the year building fullstack apps with C#, ASP.NET Core, Entity Framework, and React",
+      "Working through weekly solo and team sprints with a focus on REST APIs, relational data modeling, and keeping architectures clean",
+      "Getting hands-on with Azure deployment (AZ-900) and integrating Python-based AI features where they make sense",
+      "Finishing with a 14-week industry internship (Apr – Jul 2027)",
     ],
     technologies: [
       "C#",
@@ -34,9 +34,9 @@ export const EXPERIENCES: Experience[] = [
     from: 2021,
     to: 2024,
     highlights: [
-      "Shipped and maintained 20+ corporate and e-commerce sites end-to-end using custom WordPress, PHP, and JS",
-      "Built an internal workflow tool that automated repetitive client tasks, saving ~8 manual hours a month",
-      "Turned Figma files into responsive custom themes tuned for Core Web Vitals and WCAG accessibility",
+      "Built and looked after 20+ corporate and e-commerce sites end-to-end with custom WordPress, PHP, and JavaScript",
+      "Put together an internal tool to automate repetitive client tasks, freeing up roughly 8 hours a month for the team",
+      "Translated Figma designs into responsive custom themes with a focus on performance (Core Web Vitals) and WCAG accessibility",
     ],
     technologies: ["WordPress", "PHP", "JavaScript", "HTML", "CSS", "Figma"],
   },
@@ -49,8 +49,8 @@ export const EXPERIENCES: Experience[] = [
     from: 2020,
     to: 2022,
     highlights: [
-      "2-year program covering modern frontend architecture (JavaScript, React, HTML/CSS) and usability",
-      "Built fullstack group apps in Agile sprints using Node.js, REST APIs, Firebase, and Git",
+      "Built my foundation in modern frontend development—JavaScript, React, semantic HTML/CSS, and usability",
+      "Collaborated on fullstack group projects in Agile sprints using Node.js, REST APIs, Firebase, and Git",
     ],
     technologies: [
       "JavaScript",
